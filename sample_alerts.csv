@@ -1,0 +1,7 @@
+timestamp,alert_id,rule_description,severity,agent,source_ip,user,status,analyst_note
+2026-11-20T09:02:11Z,60122,Windows failed logon,5,WIN-LAB-01,192.0.2.44,lab-user,open,Single failed attempt; validate expected activity
+2026-11-20T09:03:02Z,60123,Windows failed logon,7,WIN-LAB-01,192.0.2.44,lab-user,open,Repeated failures in short time window
+2026-11-20T09:03:19Z,60124,Windows failed logon,7,WIN-LAB-01,192.0.2.44,lab-user,open,Correlate with adjacent authentication events
+2026-11-20T09:08:41Z,60130,Windows successful logon,3,WIN-LAB-01,192.0.2.44,lab-user,open,Check whether success followed repeated failures
+2026-11-20T10:15:00Z,60145,PowerShell process created,8,WIN-LAB-02,198.51.100.23,analyst-test,open,Review command line and parent process
+2026-11-20T11:40:12Z,60160,Account lockout,6,WIN-LAB-01,192.0.2.44,lab-user,open,Confirm account lockout event and affected user

@@ -1,0 +1,17 @@
+<!--
+  Example Wazuh local rules for a controlled lab.
+  Review rule IDs and syntax against your installed Wazuh version before deployment.
+  Back up /var/ossec/etc/rules/local_rules.xml before editing.
+  Restart the Wazuh manager only after validating the configuration.
+-->
+<group name="local,windows,authentication,">
+  <!-- Repeated Windows failed logons. Tune frequency/timeframe to your environment. -->
+  <rule id="100100" level="7" frequency="5" timeframe="120">
+    <if_group>windows</if_group>
+    <field name="win.system.eventID">^4625$</field>
+    <description>Lab: repeated Windows failed logon events (review source and target account).</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+  </rule>
+</group>
